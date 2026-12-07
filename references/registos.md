@@ -43,7 +43,7 @@ Soa a pessoa quando cada termo é usado com precisão e o argumento avança: def
 - generalizações sobre «o ser humano» ou «a condição humana» que ninguém pode discutir;
 - fechar com um mistério ou uma pergunta solta em vez de uma conclusão.
 
-**O que muda:** o §27 aplica-se só a abstrações vagas, não aos conceitos que o texto analisa. As enumerações ficam quando são distinções que o argumento usa. Os dois pontos ficam numa definição.
+**O que muda:** o §27 aplica-se só a abstrações vagas, não aos conceitos que o texto analisa. Mantém o conceito do original como sujeito e com o mesmo nome: não o troques por um verbo nem por uma pessoa («a justiça» não passa a «ser justo», nem a «quem é justo»). As enumerações ficam quando são distinções que o argumento usa. Os dois pontos ficam numa definição.
 
 > Antes: No cerne da promessa reside uma tensão profunda entre liberdade e compromisso, um eco da própria condição humana.
 > Depois: Quem promete limita a sua liberdade futura de propósito. A questão é saber porque é que essa limitação, aceite livremente, nos obriga.
