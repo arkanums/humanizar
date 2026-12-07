@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.7.0
+
+- The skill now also writes new text. It applies the patterns while drafting, then runs the second reading and the final check.
+- Added `references/memoria.md`. Once per project, if the agent can keep project memory or instruction files, the skill first does the task it was given and then asks the author whether to save writing rules there, which registers the project uses, how many words per paragraph they want, and what else they want in the rules. It saves only if the author agrees. The agent writes the rules in its own words, including one example per register, marked as an example and not a model for content, on a topic outside the project.
+- Cut two repeated examples from `SKILL.md` to make room.
+
 ## 4.6.0
 
 - Added `references/registos.md` for six registers: conversational, essay, philosophical, scientific and academic, popular science, and narrative. Each section says what sounds human in that register, which AI tells belong to it, and which patterns change. For example, a philosophical text keeps concepts as subjects, and a scientific text keeps its hedges, passive voice, and numbers. `SKILL.md` reads the section when the user names a register or the text plainly is one.

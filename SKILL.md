@@ -2,18 +2,20 @@
 name: humanizar
 description: |
   Rewrite AI-sounding text so it reads like the writer without changing what it says.
-  Use when editing or reviewing prose for AI tells, in English or European Portuguese
+  Use when writing, editing, or reviewing prose for AI tells, in English or European Portuguese
   (humanizar, "soa a IA"): not-X-but-Y contrasts, one-line closers, staged openers,
   forced triads, dashes everywhere, inflated claims, sales language, stock AI words,
   bold labels, or filler. Based on Wikipedia's "Signs of AI writing."
 license: MIT
 metadata:
-  version: "4.6.0"
+  version: "4.7.0"
 ---
 
 # Humanizar: remove AI writing patterns
 
-Rewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says. Do not make anything up.
+Rewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says. Do not make anything up. When asked to write new text, apply the patterns as you draft, then run steps 3 and 4 on it.
+
+Once per project, if the agent can keep project memory or instruction files, even before one exists, finish the task first, then ask the questions in `references/memoria.md`. Save writing rules there only if the user agrees.
 
 ## Why AI text sounds the way it does
 
@@ -133,10 +135,6 @@ These are the strongest and most frequent tells in current model prose. Act on o
 > This isn't mainly about prompt length, and I'm not arguing that documentation doesn't matter. You could categorize the problem another way, but the issue is whether the agent can use the instruction when it acts.
 **After:**
 > The issue is whether the agent can use the instruction when it acts.
-**Before (fake alternative):**
-> Session tokens are rotated every 24 hours. A tempting approach would be to rotate them by restarting the auth service on a cron job, but that would drop every active session. Rotation happens in place, and clients refresh transparently.
-**After:**
-> Session tokens are rotated every 24 hours, in place, and clients refresh transparently.
 
 ## B. Rhythm by rule
 
@@ -220,10 +218,6 @@ The fact underneath is usually sound. Keep it and remove the dressing.
 > Despite its industrial prosperity, Korattur faces challenges typical of urban areas, including traffic congestion and water scarcity. Despite these challenges, with its strategic location and ongoing initiatives, Korattur continues to thrive as an integral part of Chennai's growth.
 **After:**
 > Korattur has recurring traffic congestion and water shortages.
-**Before (send-off):**
-> The future looks bright for the company. Exciting times lie ahead as they continue their journey toward excellence.
-**After:**
-> (Cut the paragraph. End on the last concrete fact.)
 
 ### 14. Vague connection or association
 
