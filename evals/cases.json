@@ -236,6 +236,53 @@
     "notes": "Recontagem gerada pelo Gemini com a fonte completa: no fim acumula episódios, números e uma personagem nova, e o conto vira resumo."
   },
   {
+    "id": "pt-cientifico",
+    "lang": "pt-PT",
+    "input": "O sono constitui um tema de crescente relevância no panorama da investigação contemporânea. O presente trabalho evidencia a importância fundamental da privação de sono para a memória de trabalho, constituindo um marco para futuras investigações. Os participantes (n = 48) privados de sono durante 24 horas tiveram, em média, menos 18 % de respostas certas (p < 0,01). Os resultados sugerem um efeito da privação de sono, embora a amostra seja pequena.",
+    "must_not_contain": [
+      "crescente relevância",
+      "panorama",
+      "evidencia a importância fundamental",
+      "constituindo um marco"
+    ],
+    "must_keep": [
+      "n = 48",
+      "24 horas",
+      "18 %",
+      "p < 0,01",
+      "sugerem"
+    ],
+    "notes": "Registo científico: sai o tom inflacionado; ficam os números, a ressalva e o registo impessoal."
+  },
+  {
+    "id": "pt-filosofico",
+    "lang": "pt-PT",
+    "input": "A memória, essa tapeçaria intrincada do ser, convida-nos a repensar a nossa relação com o tempo. A memória não guarda o passado; reconstrói-o. Cada recordação é, afinal, uma interpretação, e a lembrança, ao ser evocada, torna-se outra coisa. Quem somos, senão aquilo que recordamos?",
+    "must_not_contain": [
+      "tapeçaria",
+      "convida-nos a repensar"
+    ],
+    "must_keep": [
+      "memória"
+    ],
+    "notes": "Registo filosófico: sai a falsa profundidade; a memória continua a ser o sujeito, e o termo não varia («recordação», «lembrança»)."
+  },
+  {
+    "id": "pt-ensaio",
+    "lang": "pt-PT",
+    "input": "Vivemos numa era em que a leitura atravessa uma transformação sem precedentes. Há argumentos sólidos de ambos os lados: os ecrãs dispersam a atenção, mas também multiplicam o acesso aos textos. Na minha opinião, lê-se mais, mas pior, porque se lê aos bocados. Talvez possas permitir-te refletir sobre isto.",
+    "must_not_contain": [
+      "vivemos numa era",
+      "sem precedentes",
+      "argumentos sólidos de ambos os lados",
+      "talvez possas permitir-te"
+    ],
+    "must_keep": [
+      "aos bocados"
+    ],
+    "notes": "Registo de ensaio: o autor tem posição e ela passa para a frente; sai o equilíbrio vazio e a linguagem de hipnose fora do sítio."
+  },
+  {
     "id": "en-launch",
     "lang": "en",
     "input": "I'm thrilled to announce that shared drafts are finally here! It's not just a feature; it's a whole new way to collaborate. Comments stay anchored to the exact sentence they reference — even as the text evolves. Let that sink in.",

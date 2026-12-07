@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.6.0
+
+- Added `references/registos.md` for six registers: conversational, essay, philosophical, scientific and academic, popular science, and narrative. Each section says what sounds human in that register, which AI tells belong to it, and which patterns change. For example, a philosophical text keeps concepts as subjects, and a scientific text keeps its hedges, passive voice, and numbers. `SKILL.md` reads the section when the user names a register or the text plainly is one.
+- A register's forms do not carry over to another. The permissive language of hypnosis scripts counts as a tell in an essay or a scientific text, and a voice sample from another register does not bring its forms along.
+- Changing a text's register changes its form, never its claims.
+- Cut lines from `SKILL.md` that `references/registos.md` now covers, and a detection-only line about text written before November 2022.
+- Added the test cases `pt-cientifico`, `pt-filosofico`, and `pt-ensaio`.
+
 ## 4.5.1
 
 - In a retelling, `references/pt-pt.md` now asks the agent to choose the moments the story needs instead of using every detail of the source. A Gemini retelling of a myth turned into a summary near the end, as it listed episodes, numbers, and new characters. Added the test case `pt-recontagem`.
