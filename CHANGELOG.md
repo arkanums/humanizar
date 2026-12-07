@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.7.1
+
+- When writing new text, the skill never invents the author's own experiences. It asks the author for one only when the text needs it, such as a personal essay, a column, or a testimony, or leaves a marked gap for the author to fill. Philosophical and political essays argue with reasons and with general or hypothetical examples, not with the author's life. In tests, an essay on cycling in the city opened with "Ando de bicicleta na cidade há uns anos", which the author never said.
+
 ## 4.7.0
 
 - The skill now also writes new text. It applies the patterns while drafting, then runs the second reading and the final check.
