@@ -17,6 +17,8 @@ Humanizar reescreve texto que soa a IA para que soe a uma pessoa, sem mudar o qu
 
 Mantém as aspas « », os travessões de diálogo, e o hífen dos pronomes (*disse-lhe*). A lista completa está em [`references/pt-pt.md`](references/pt-pt.md).
 
+A skill serve para escrever textos novos e para rever textos já escritos. Na primeira vez que a usa num projeto, se o seu agente tiver memória de projeto, pergunta-lhe se quer guardar lá regras de escrita: o tom, o número de palavras por parágrafo e o que mais quiser. Só guarda se disser que sim. Assim, o agente escreve melhor logo à primeira, mesmo sem chamar a skill.
+
 Pode também pedir um tom: conversacional, ensaio, filosófico, científico, divulgação ou narrativa. Cada tom tem as suas regras em [`references/registos.md`](references/registos.md). Um texto filosófico mantém os conceitos como sujeito, e um texto científico mantém as ressalvas, a voz passiva e os números. Mudar de tom muda a forma, nunca o que o texto afirma.
 
 ```
