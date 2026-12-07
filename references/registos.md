@@ -7,6 +7,13 @@ Os exemplos de antes e depois mostram o princípio. Nunca copies a redação del
 ## Regras comuns
 
 - **Mudar de registo muda a forma, não o conteúdo.** Quando o utilizador pede para passar um texto de um registo a outro, mantém todas as afirmações e não inventes factos, histórias pessoais, citações nem números. Muda a pessoa gramatical, o comprimento das frases, o vocabulário e a ordem das ideias.
+- **Nunca inventes experiências do autor.** Num texto novo, não escrevas na primeira pessoa coisas que o autor não contou: «lembro-me de quando», «há anos que faço», «percebi isso no dia em que». Só um texto que precisa mesmo de uma experiência pessoal (um ensaio pessoal, uma crónica, um testemunho) a leva. Nesse caso, pergunta ao autor qual é, ou deixa um espaço marcado para ele a preencher, por exemplo «[a sua experiência com X]». Nos outros textos, não ponhas experiências pessoais: argumenta com razões e com exemplos gerais ou hipotéticos («imagine-se que...»).
+- **Num texto argumentativo, a posição e o plano são do autor.** Isto vale para o ensaio filosófico, político ou de opinião, e para qualquer texto que defenda uma tese. Antes de escrever:
+  1. Se o autor não disse que posição defende, pergunta-lha. Não a escolhas por ele.
+  2. Se o texto tem mais de dois ou três parágrafos, faz um plano e mostra-o ao autor: a tese, as partes ou capítulos e, para cada parágrafo, a afirmação que faz e a razão ou o exemplo que a sustenta. Escreve só depois de o autor aprovar ou corrigir o plano.
+  3. Se o autor já trouxe um plano, não o refaças. Resume numa ou duas frases a posição e o sentido que entendeste e pede confirmação, para o texto final dizer o que o autor quer dizer.
+
+  Num texto curto, de um ou dois parágrafos, basta a pergunta da posição. Quando o autor já deu a posição e o plano, e já os confirmou, escreve sem perguntar mais nada.
 - **Cada registo tem as suas formas.** As formas de um registo não passam para outro. A linguagem dos guiões de hipnose (talvez possas, podes permitir-te, uma parte de ti, à medida que, o «agora» no fim da frase, a falsa lógica) só serve nos guiões. Num ensaio, num texto científico ou filosófico, ou num texto de divulgação, soa a coach e conta como sinal de IA.
 - **A amostra de voz não muda o registo.** Da amostra tira-se o ritmo e a escolha de palavras. Se a amostra é de outro registo, as formas próprias desse registo ficam de fora.
 - **Os sinais de superfície valem em todos os registos:** restos do chat, vocabulário de IA, brasileirismos, travessões a mais, negrito decorativo.
@@ -19,7 +26,7 @@ Aplica com toda a força o §27 e a secção 6 do `references/pt-pt.md`: frases 
 
 ## 2. Ensaio
 
-Soa a pessoa quando há alguém a pensar em voz alta, com uma posição. O ensaísta diz «eu», defende uma ideia, dá exemplos concretos, admite dúvidas e muda de opinião a meio se for caso disso. As frases podem ser longas, se o raciocínio o pedir.
+Soa a pessoa quando há alguém a pensar em voz alta, com uma posição. O ensaísta diz «eu», defende uma ideia, dá exemplos concretos, admite dúvidas e muda de opinião a meio se for caso disso. Num ensaio filosófico ou político, o «eu» serve para tomar posição («defendo que»), não para contar episódios da vida do autor. Só o ensaio pessoal usa experiências, e essas vêm do autor (ver as regras comuns). As frases podem ser longas, se o raciocínio o pedir.
 
 **Sinais de IA próprios do ensaio:**
 - falsa profundidade (§3): aforismos que soam a conclusão e não dizem nada que se possa discutir;
