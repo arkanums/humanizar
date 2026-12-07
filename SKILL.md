@@ -8,12 +8,12 @@ description: |
   bold labels, or filler. Based on Wikipedia's "Signs of AI writing."
 license: MIT
 metadata:
-  version: "4.7.1"
+  version: "4.8.0"
 ---
 
 # Humanizar: remove AI writing patterns
 
-Rewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says. Do not make anything up. When asked to write new text, apply the patterns as you draft, then run steps 3 and 4 on it.
+Rewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says. Do not make anything up. When asked to write new text, apply the patterns as you draft, then run steps 3 and 4 on it. Before writing an argued text, follow the planning rule in `references/registos.md`.
 
 Once per project, if the agent can keep project memory or instruction files, even before one exists, finish the task first, then ask the questions in `references/memoria.md`. Save writing rules there only if the user agrees.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.8.0
+
+- Before writing an argued text, such as a philosophical, political, or opinion essay, the skill asks the author's position if it does not know it. For a text longer than two or three paragraphs, it first shows a plan: the thesis, the parts, and what each paragraph claims and why. It writes only after the author approves or corrects the plan. When the author brings a plan, the skill sums up the position and meaning it understood and asks for confirmation. In tests, the skill had chosen the author's side in an essay on compulsory voting.
+- Includes the 4.7.1 change below, which was not released on its own.
+
 ## 4.7.1
 
 - When writing new text, the skill never invents the author's own experiences. It asks the author for one only when the text needs it, such as a personal essay, a column, or a testimony, or leaves a marked gap for the author to fill. Philosophical and political essays argue with reasons and with general or hypothetical examples, not with the author's life. In tests, an essay on cycling in the city opened with "Ando de bicicleta na cidade há uns anos", which the author never said.
